@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.1.3] - GPT-6.3 Astra pricing
+
+- Restore 24-hour cost estimates when usage includes GPT-6.3 Astra responses.
+
 ## [0.1.2] - GPT-6.2 pricing
 
 - Restore cost estimates for GPT-6.2 Sol and Astra responses.
